@@ -1,6 +1,6 @@
-### Table of Contents
+# Table of Contents
 
-# Introduction
+## Introduction
 
 What is Lubuntu?
 
@@ -9,7 +9,7 @@ Thanks for using Lubuntu
 Authors
 
 
-# Chapter 1: Installing Lubuntu
+## Chapter 1: Installing Lubuntu
 
 Short blurb
 
