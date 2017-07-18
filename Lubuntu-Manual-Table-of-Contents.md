@@ -1,6 +1,6 @@
-Table of Contents
+### Table of Contents
 
-Introduction
+## Introduction
 
 What is Lubuntu?
 
@@ -9,12 +9,12 @@ Thanks for using Lubuntu
 Authors
 
 
-Chapter 1: Installing Lubuntu
+# Chapter 1: Installing Lubuntu
 
 Short blurb
 
 
-Chapter 1.1: Retrieving the image
+# Chapter 1.1: Retrieving the image
 
 Images we offer
 
@@ -23,7 +23,7 @@ Download methods available
 Verifying the image
 
 
-Chapter 1.2: Booting the image
+# Chapter 1.2: Booting the image
 
 Burning the image somewhere
 
@@ -36,7 +36,7 @@ Secure boot
 Boot options
 
 
-Chapter 1.3: Installation process
+# Chapter 1.3: Installation process
 
 Complete installation process
 
@@ -45,7 +45,7 @@ Different installation options
 Rebooting
 
 
-Chapter 2: Upgrading from Lubuntu 16.04 LTS
+## Chapter 2: Upgrading from Lubuntu 16.04 LTS
 
 Short blurb
 
