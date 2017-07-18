@@ -16,24 +16,24 @@ Short blurb
 
 ## Chapter 1.1: Retrieving the image
 
-### Images we offer
+Images we offer
 
-### Download methods available
+Download methods available
 
-### Verifying the image
+Verifying the image
 
 
 ## Chapter 1.2: Booting the image
 
-### Burning the image somewhere
+Burning the image somewhere
 
-### Virtualization
+Virtualization
 
-### BIOS
+BIOS
 
-### Secure boot
+Secure boot
 
-### Boot options
+Boot options
 
 
 ## Chapter 1.3: Installation process
