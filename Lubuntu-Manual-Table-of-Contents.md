@@ -1,6 +1,6 @@
 # Table of Contents
 
-## Introduction
+# Introduction
 
 What is Lubuntu?
 
@@ -626,21 +626,19 @@ Reporting bugs properly
 Bug statuses
 
 
-### Appendix A: Using the Terminal
+ # Appendix A: Using the Terminal
 
 Explain how to use basic terminal commands and where to learn more about the terminal
 
 
-
-### Appendix B: History of Lubuntu
+ # Appendix B: History of Lubuntu
 
 Where did Lubuntu come from?
 
 When was it founded?
 
 
-
-### Appendix C: LXQt
+# Appendix C: LXQt
 
 Explain what LXQt is
 
