@@ -9,34 +9,34 @@ Thanks for using Lubuntu
 Authors
 
 
-## Chapter 1: Installing Lubuntu
+# Chapter 1: Installing Lubuntu
 
 Short blurb
 
 
-# Chapter 1.1: Retrieving the image
+## Chapter 1.1: Retrieving the image
 
-Images we offer
+### Images we offer
 
-Download methods available
+### Download methods available
 
-Verifying the image
-
-
-# Chapter 1.2: Booting the image
-
-Burning the image somewhere
-
-Virtualization
-
-BIOS
-
-Secure boot
-
-Boot options
+### Verifying the image
 
 
-# Chapter 1.3: Installation process
+## Chapter 1.2: Booting the image
+
+### Burning the image somewhere
+
+### Virtualization
+
+### BIOS
+
+### Secure boot
+
+### Boot options
+
+
+## Chapter 1.3: Installation process
 
 Complete installation process
 
@@ -45,29 +45,29 @@ Different installation options
 Rebooting
 
 
-## Chapter 2: Upgrading from Lubuntu 16.04 LTS
+# Chapter 2: Upgrading from Lubuntu 16.04 LTS
 
 Short blurb
 
 
-Chapter 2.1: do-release-upgrade
+## Chapter 2.1: do-release-upgrade
 
 Upgrading via do-release-upgrade
 
 
-Chapter 2.2: Software Updates
+## Chapter 2.2: Software Updates
 
 Upgrade via the GUI
 
 
 
-Chapter 3: Applications
+# Chapter 3: Applications
 
 List of default applications
 
 
 
-Chapter 3.1: Internet applications
+## Chapter 3.1: Internet applications
 
 List of Internet applications
 
@@ -75,7 +75,7 @@ Short blurb
 
 
 
-Chapter 3.1.1: Firefox
+## Chapter 3.1.1: Firefox
 
 Description
 
@@ -87,7 +87,7 @@ How to launch
 
 
 
-Chapter 3.1.2: Pidgin
+## Chapter 3.1.2: Pidgin
 
 Description
 
@@ -99,7 +99,7 @@ How to launch
 
 
 
-Chapter 3.1.3: Sylpheed
+## Chapter 3.1.3: Sylpheed
 
 Description
 
@@ -111,7 +111,7 @@ How to launch
 
 
 
-Chapter 3.1.4: Transmission
+## Chapter 3.1.4: Transmission
 
 Description
 
@@ -123,7 +123,7 @@ How to launch
 
 
 
-Chapter 3.2: Office applications
+## Chapter 3.2: Office applications
 
 List of Office applications
 
@@ -131,7 +131,7 @@ Short blurb
 
 
 
-Chapter 3.2.1: AbiWord
+## Chapter 3.2.1: AbiWord
 
 Description
 
@@ -143,7 +143,7 @@ How to launch
 
 
 
-Chapter 3.2.2: Gnumeric
+## Chapter 3.2.2: Gnumeric
 
 Description
 
@@ -155,7 +155,7 @@ How to launch
 
 
 
-Chapter 3.2.3: Document Viewer
+## Chapter 3.2.3: Document Viewer
 
 Description
 
@@ -167,7 +167,7 @@ How to launch
 
 
 
-Chapter 3.2.4: Simple Scan
+## Chapter 3.2.4: Simple Scan
 
 Description
 
@@ -179,7 +179,7 @@ How to launch
 
 
 
-Chapter 3.3: Accessories
+## Chapter 3.3: Accessories
 
 List of Accessories
 
@@ -187,7 +187,7 @@ Short blurb
 
 
 
-Chapter 3.3.1: mtPaint
+## Chapter 3.3.1: mtPaint
 
 Description
 
@@ -199,7 +199,7 @@ How to launch
 
 
 
-Chapter 3.3.2: PCManFM
+## Chapter 3.3.2: PCManFM
 
 Description
 
@@ -211,7 +211,7 @@ How to launch
 
 
 
-Chapter 3.3.3: Galculator
+## Chapter 3.3.3: Galculator
 
 Description
 
@@ -223,7 +223,7 @@ How to launch
 
 
 
-Chapter 3.3.4: Leafpad
+## Chapter 3.3.4: Leafpad
 
 Description
 
@@ -235,7 +235,7 @@ How to launch
 
 
 
-Chapter 3.3.5: Screenshot
+## Chapter 3.3.5: Screenshot
 
 Description
 
@@ -247,7 +247,7 @@ How to launch
 
 
 
-Chapter 3.3.6: Xpad
+## Chapter 3.3.6: Xpad
 
 Description
 
@@ -259,7 +259,7 @@ How to launch
 
 
 
-Chapter 3.3.7: Archive Manager
+## Chapter 3.3.7: Archive Manager
 
 Description
 
@@ -271,7 +271,7 @@ How to launch
 
 
 
-Chapter 3.3.8: Character Map
+## Chapter 3.3.8: Character Map
 
 Description
 
@@ -283,7 +283,7 @@ How to launch
 
 
 
-Chapter 3.3.9: GNOME MPlayer
+## Chapter 3.3.9: GNOME MPlayer
 
 Description
 
@@ -295,7 +295,7 @@ How to launch
 
 
 
-Chapter 3.3.10: PulseAudio Volume Control
+## Chapter 3.3.10: PulseAudio Volume Control
 
 Description
 
@@ -307,7 +307,7 @@ How to launch
 
 
 
-Chapter 3.3.11: Xfburn
+## Chapter 3.3.11: Xfburn
 
 Description
 
@@ -319,37 +319,37 @@ How to launch
 
 
 
-Chapter 4: System Configuration, Maintenance, and Administration
+## Chapter 4: System Configuration, Maintenance, and Administration
 
 Short blurb
 
 
 
-Chapter 4.1: Software Updates
+## Chapter 4.1: Software Updates
 
 Short blurb
 
 
 
-Chapter 4.1.1: Software Updater/Software & Updates
+## Chapter 4.1.1: Software Updater/Software & Updates
 
 Explain how to use and configure Software Updater as well as Software & Updates and the advantages/disadvantages of using them
 
 
 
-Chapter 4.1.2: GDebi Package Installer
+## Chapter 4.1.2: GDebi Package Installer
 
 Explain how to use and configure the GDebi Package Installer and the advantages/disadvantages of using it
 
 
 
-Chapter 4.1.2: Synaptic Package Manager
+## Chapter 4.1.2: Synaptic Package Manager
 
 Explain how to use and configure the Synaptic Package Manager and the advantages/disadvantages of using it
 
 
 
-Chapter 4.1.3: GNOME Software
+## Chapter 4.1.3: GNOME Software
 
 Description
 
@@ -361,13 +361,13 @@ How to launch
 
 
 
-Chapter 4.2: Tweaking your desktop
+## Chapter 4.2: Tweaking your desktop
 
 Short blurb
 
 
 
-Chapter 4.2.1: Openbox Configuration Manager
+## Chapter 4.2.1: Openbox Configuration Manager
 
 Description
 
@@ -379,7 +379,7 @@ How to launch
 
 
 
-Chapter 4.2.2: The Customize look and feel tool
+## Chapter 4.2.2: The Customize look and feel tool
 
 Description
 
@@ -389,7 +389,7 @@ How to launch
 
 
 
-Chapter 4.2.3: Monitor settings
+## Chapter 4.2.3: Monitor settings
 
 Description
 
@@ -399,19 +399,7 @@ How to launch
 
 
 
-Chapter 4.2.4: Power Manager
-
-Description
-
-Usage and screenshots
-
-Version
-
-How to launch
-
-
-
-Chapter 4.2.5: XScreenSaver
+## Chapter 4.2.4: Power Manager
 
 Description
 
@@ -423,7 +411,19 @@ How to launch
 
 
 
-Chapter 4.2.6: Light Locker Settings
+## Chapter 4.2.5: XScreenSaver
+
+Description
+
+Usage and screenshots
+
+Version
+
+How to launch
+
+
+
+## Chapter 4.2.6: Light Locker Settings
 
 Description
 
@@ -433,7 +433,7 @@ How to launch
 
 
 
-Chapter 4.2.7: Time and Date
+## Chapter 4.2.7: Time and Date
 
 Description
 
@@ -443,7 +443,7 @@ How to launch
 
 
 
-Chapter 4.2.8: LXPanel
+## Chapter 4.2.8: LXPanel
 
 Description
 
@@ -455,7 +455,7 @@ How to configure
 
 
 
-Chapter 4.2.9: Desktop Preferences
+## Chapter 4.2.9: Desktop Preferences
 
 Description
 
@@ -465,7 +465,7 @@ How to launch
 
 
 
-Chapter 4.2.10: Language Support
+## Chapter 4.2.10: Language Support
 
 Description
 
@@ -475,7 +475,7 @@ How to launch
 
 
 
-Chapter 4.2.11: Keyboard and Mouse
+## Chapter 4.2.11: Keyboard and Mouse
 
 Description
 
@@ -485,7 +485,7 @@ How to launch
 
 
 
-Chapter 4.2.12: LXSession configuration
+## Chapter 4.2.12: LXSession configuration
 
 Description
 
@@ -495,19 +495,19 @@ How to launch
 
 
 
-Chapter 4.2.13: User Management
+## Chapter 4.2.13: User Management
 
 How to manage users through the graphical application and the terminal
 
 
 
-Chapter 4.3: Advanced
+## Chapter 4.3: Advanced
 
 Short blurb
 
 
 
-Chapter 4.3.1: Network/Network connections
+## Chapter 4.3.1: Network/Network connections
 
 Description
 
@@ -519,7 +519,7 @@ How to configure
 
 
 
-Chapter 4.3.2: GNOME Disks
+## Chapter 4.3.2: GNOME Disks
 
 Description
 
@@ -529,7 +529,7 @@ How to launch
 
 
 
-Chapter 4.3.3: Fcitx Configuration
+## Chapter 4.3.3: Fcitx Configuration
 
 Description
 
@@ -539,61 +539,61 @@ How to launch
 
 
 
-Chapter 5: Contributing to Lubuntu
+## Chapter 5: Contributing to Lubuntu
 
 Short blurb and general contact info
 
 
 
-Chapter 5.1: Development Team
+## Chapter 5.1: Development Team
 
 How to get involved with the development team
 
 
 
-Chapter 5.2: Quality Assurance Team
+## Chapter 5.2: Quality Assurance Team
 
 How to get involved with the QA team and basic documentation for doing QA related tasks
 
 
 
-Chapter 5.3: Communications Team
+## Chapter 5.3: Communications Team
 
 How to get involved with the communications team
 
 
 
-Chapter 5.4: Artwork Team
+## Chapter 5.4: Artwork Team
 
 How to get involved with the artwork team
 
 
 
-Chapter 5.5: IRC Team
+## Chapter 5.5: IRC Team
 
 How to get involved with the IRC team
 
 
 
-Chapter 5.6: Global Team
+## Chapter 5.6: Global Team
 
 How to get involved with the Global team
 
 
 
-Chapter 5.7: Documentation Team
+## Chapter 5.7: Documentation Team
 
 How to get involved with the documentation team and contributing to this book
 
 
 
-Chapter 6: Getting Help and Reporting Problems
+## Chapter 6: Getting Help and Reporting Problems
 
 Short blurb and basic information
 
 
 
-Chapter 6.1: Mailing lists
+## Chapter 6.1: Mailing lists
 
 How to send emails to the mailing lists
 
@@ -601,7 +601,7 @@ Mailing list conduct
 
 
 
-Chapter 6.2: IRC
+## Chapter 6.2: IRC
 
 How to use IRC
 
@@ -609,7 +609,7 @@ IRC conduct
 
 
 
-Chapter 6.3: Other methods of
+## Chapter 6.3: Other methods of
 
 Other ways you can get help with
 
@@ -619,21 +619,20 @@ any problem you are having
 
 
 
-Chapter 6.4: Reporting bugs
+## Chapter 6.4: Reporting bugs
 
 Reporting bugs properly
 
 Bug statuses
 
 
-
-Appendix A: Using the Terminal
+### Appendix A: Using the Terminal
 
 Explain how to use basic terminal commands and where to learn more about the terminal
 
 
 
-Appendix B: History of Lubuntu
+### Appendix B: History of Lubuntu
 
 Where did Lubuntu come from?
 
@@ -641,7 +640,7 @@ When was it founded?
 
 
 
-Appendix C: LXQt
+### Appendix C: LXQt
 
 Explain what LXQt is
 
