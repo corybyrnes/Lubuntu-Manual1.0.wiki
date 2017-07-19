@@ -64,6 +64,16 @@ Upgrade via the GUI
 # Chapter 3: Applications
 
 List of default applications
+Lubuntu 10.4 has a number of built in Applications that will enrich the user experience. These Applications are a balance between ease of use and low system resource usage.
+
+Applications in Lubuntu are characterized into the following groups:
+
+Accessories
+Graphics
+Internet
+Office
+Sound and Video
+ 
 
 
 
@@ -71,25 +81,24 @@ List of default applications
 
 List of Internet applications
 
-Short blurb
+Lubuntu comes pre-packaged with several Internet applications to help keep you connected. 
 
 
 
 ## Chapter 3.1.1: Firefox
 
-Description
+Lubuntu's default web browser is Firefox. It ensures a fast and secure browsing experience of the World Wide Web.
+More info: [Mozilla](www.mozilla.org)
+(Screenshot) 
 
-Usage and screenshots
+Navigation: 
 
-Version
-
-How to launch
-
-
+1. On the bottom left of the screen, click on the LXDE menu icon (Screenshot 1)
+2. Menu > Internet > Firefox Web Browser (Screenshot 2)
 
 ## Chapter 3.1.2: Pidgin
 
-Description
+Pidgin Internet Messenger is a universal chat client that supports several networks.
 
 Usage and screenshots
 
